@@ -133,6 +133,12 @@ Redesigned the pipeline order (classify-then-segment), reconciled two incompatib
 
 ## `> git log --experience`
 
+**AI/ML Engineer (Contract)** &middot; Apex AI Arabia &middot; `Jul 2026 – Nov 2026` &middot; Riyadh, Saudi Arabia (Remote)
+- Built and deployed production RAG pipelines using Pinecone and pgvector for accurate, low-latency retrieval
+- Engineered LangGraph multi-agent workflows for automated reasoning and task orchestration
+- Shipped scalable FastAPI APIs with LangSmith and Langfuse observability for tracing and evaluation
+`Python` `LangGraph` `RAG` `Pinecone` `pgvector` `FastAPI` `LangSmith` `Langfuse`
+
 **Freelance AI/ML Engineer** &middot; Fiverr & direct clients &middot; `Dec 2022 – Present`
 - Delivered complete, production-ready AI/ML systems for independent clients rather than prototypes
 - Built and iterated a multi-file algorithmic trading system with indicator, LSTM, and PPO signal modules
@@ -217,7 +223,6 @@ Redesigned the pipeline order (classify-then-segment), reconciled two incompatib
 <img src="https://raw.githubusercontent.com/fahamgeer177/fahamgeer177/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
 
-*(Snake animation renders once the workflow below has run at least once — see setup note at the bottom.)*
 
 ---
 
